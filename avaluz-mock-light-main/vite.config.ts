@@ -8,13 +8,6 @@ export default defineConfig(({ mode }) => ({
   server: {
     host: "::",
     port: 8080,
-    proxy: {
-      '/api/webhook': {
-        target: 'https://memoken.com',
-        changeOrigin: true,
-        rewrite: (path) => path.replace(/^\/api\/webhook/, '/webhook/avaluz'),
-      },
-    },
   },
   plugins: [react(), mode === "development" && componentTagger()].filter(Boolean),
   resolve: {

@@ -241,7 +241,7 @@ const Simulator = () => {
 
       console.log('Sending to webhook:', webhookData);
 
-      const response = await fetch('/api/webhook', {
+      const response = await fetch('https://memoken.com/webhook/avaluz', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
